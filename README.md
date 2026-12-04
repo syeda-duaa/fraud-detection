@@ -124,3 +124,10 @@ but was only tested here with partial requests for demonstration.
 - `src/api/` — FastAPI serving layer
 - `notebooks/` — exploratory work only, nothing here should be load-bearing
 - `tests/` — unit tests for feature functions and threshold/cost logic
+
+
+---
+
+**[Read the case study →](https://syeda-duaa.github.io/work/fraud-detection/)** — the full write-up of the metric mismatch, the cost-sensitivity table, and what SHAP found. Nothing there is claimed without a file here behind it.
+
+[Portfolio](https://syeda-duaa.github.io) · [Syeda Dua Bukhari](https://github.com/syeda-duaa)
